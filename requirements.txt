@@ -1,0 +1,19 @@
+# DeepLeaf API - Python Dependencies
+# Production Requirements
+
+# Web Framework
+flask==3.0.0
+werkzeug==3.0.1
+
+# Deep Learning
+torch==2.1.0
+torchvision==0.16.0
+
+# Image Processing
+pillow==10.1.0
+
+# File Download
+gdown==4.7.1
+
+# Utilities
+gunicorn==21.2.0
